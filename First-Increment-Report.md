@@ -10,10 +10,10 @@ To create a global crowd sourcing marketplace website which allows the potential
 <p>Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. </p>
 
 **•	Specific Features:**
-1. 1.	Google API: This API is used for the OAuth Google login.
-1. 2.	Facebook API: This API is also used for the OAuth FB login.
-1. 3.	Google Maps API: We are integrating our application with Maps to search a hiring employee nearby, if needed to meet personally to discuss the ideas.
-1. 4.	Bitcoin Developer API: This API uses the block chain wallet method which is an easy method for websites to receive the bitcoin payments.
+1. Google API: This API is used for the OAuth Google login.
+1. Facebook API: This API is also used for the OAuth FB login.
+1. Google Maps API: We are integrating our application with Maps to search a hiring employee nearby, if needed to meet personally to discuss the ideas.
+1. Bitcoin Developer API: This API uses the block chain wallet method which is an easy method for websites to receive the bitcoin payments.
 
 **•	Significance:**
 o	Helps to develop individual profiles as they complete more work.
