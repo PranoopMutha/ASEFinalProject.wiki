@@ -1,4 +1,5 @@
-** PROJECT PROPOSAL **
+**PROJECT PROPOSAL**
+
 Workspace
 The problem:
 Many people with good experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. 
