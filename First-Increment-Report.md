@@ -1,8 +1,9 @@
 **I.	Introduction**
 <p>It is a system for knowledge and expertise exchange between people. No money is involved, one person provides a service to another person to get some points in the app, and those points can only be used to get services from other people. After each service, a rating is available to measure the performance and attitude of the service provider, which is one of the factors used in calculating points rate. As future developers, we wanted to develop this application which will be useful to many of the developers like us, who wanted to showcase their skills to promote themselves and be successful in their future endeavors. So, we are restricting the field of work to IT Industry.</p>
- 
+
+
 **II.	Project Goal and Objectives **
-<p>•	Overall Goal: To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.</p>
+•	Overall Goal: To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.
 </p>•	Specific Objectives: Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. </p>
 
 **•	Specific Features:**
