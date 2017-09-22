@@ -6,7 +6,7 @@ II.	**Project Goal and Objectives**
 
 **<p>•	Overall Goal:** 
 To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.</p>
-**•	Specific Objectives: **
+•**	Specific Objectives:**
 <p>Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. </p>
 
 **•	Specific Features:**
