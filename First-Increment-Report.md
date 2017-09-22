@@ -16,13 +16,13 @@ To create a global crowd sourcing marketplace website which allows the potential
 1. Bitcoin Developer API: This API uses the block chain wallet method which is an easy method for websites to receive the bitcoin payments.
 
 **•	Significance:**
-o	Helps to develop individual profiles as they complete more work.
-o	Get to know more people working in different areas of interest.
-o	The employers and employees can find each other.
-o	Post work for site members bidding on in a competitive tender process.
-o	Awarding points for the work done and in turn the points can be encashed.
-o	We can also receive reviews and suggestions from the other peers and vice-versa.
-o	Initial registration fee and some free points awarded as a joining bonus.</p>
+* Helps to develop individual profiles as they complete more work.
+* Get to know more people working in different areas of interest.
+* The employers and employees can find each other.
+* Post work for site members bidding on in a competitive tender process.
+* Awarding points for the work done and in turn the points can be encashed.
+* We can also receive reviews and suggestions from the other peers and vice-versa.
+* Initial registration fee and some free points awarded as a joining bonus.
 
 **III.	Project Plan (using Zen Hub Tool)**
 1)	Schedule for four different increments 
@@ -31,25 +31,26 @@ o	Initial registration fee and some free points awarded as a joining bonus.</p>
 •	Service Implementation (Implementation and Testing)
 2)	Project Timelines, Members, Task Responsibility
 •	Project Timelines:
-Increment 1 and 2:
-Task1: Design a login page and sign in using Google Login.
-Task2: Design a login page and sign in using Facebook Login.
-Task3: Design a register page and sign up for the application.
-Task4: Create Profile Pages for the employee to enter his background information and integrating the profile pages.
-Task5 (Common Task): Research on Push Notification and setting up the environment for the application.
 
-Increment 3:
-Task1: Retrieving jobs related to the user profile. 
-Task2: Integrating Google Maps API for searching users nearby.
-Task3: Developing Users Profile.
-Task4: Connecting with the External DB
-Task5 (Common Task): Research on Bitcoin API.
+**Increment 1 and 2:**
+* Task 1: Design a login page and sign in using Google Login.
+* Task 2: Design a login page and sign in using Facebook Login.
+* Task 3: Design a register page and sign up for the application.
+* Task 4: Create Profile Pages for the employee to enter his background information and integrating the profile pages.
+* Task 5: (Common Task): Research on Push Notification and setting up the environment for the application.
 
-Increment4:
-Task1: Integrating Bitcoin API
-Task2: Integrating whole application and redirecting pages.
+**Increment 3:**
+* Task 1: Retrieving jobs related to the user profile. 
+* Task 2: Integrating Google Maps API for searching users nearby.
+* Task 3: Developing Users Profile.
+* Task 4: Connecting with the External DB
+* Task 5: (Common Task): Research on Bitcoin API.
 
-3)	Burndown Chart
+**Increment4:**
+* Task 1: Integrating Bitcoin API
+* Task 2: Integrating whole application and redirecting pages.
+
+**3)	Burndown Chart**
  
     
 IV.	First Increment Report
