@@ -4,6 +4,7 @@ I.	Introduction
 II.	Project Goal and Objectives 
 <p>•	Overall Goal: To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.</p>
 </p>•	Specific Objectives: Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. </p>
+
 </p>•	Specific Features:</p>
 </p>1.	Google API: This API is used for the OAuth Google login.
 2.	Facebook API: This API is also used for the OAuth FB login.
