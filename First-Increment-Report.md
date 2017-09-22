@@ -1,16 +1,17 @@
-I.	Introduction
+**I.	Introduction**
 <p>It is a system for knowledge and expertise exchange between people. No money is involved, one person provides a service to another person to get some points in the app, and those points can only be used to get services from other people. After each service, a rating is available to measure the performance and attitude of the service provider, which is one of the factors used in calculating points rate. As future developers, we wanted to develop this application which will be useful to many of the developers like us, who wanted to showcase their skills to promote themselves and be successful in their future endeavors. So, we are restricting the field of work to IT Industry.</p>
  
-II.	Project Goal and Objectives 
+**II.	Project Goal and Objectives **
 <p>•	Overall Goal: To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.</p>
 </p>•	Specific Objectives: Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. </p>
 
-•	Specific Features:
-1.	Google API: This API is used for the OAuth Google login.
+**•	Specific Features:**
+<p>1.	Google API: This API is used for the OAuth Google login.
 2.	Facebook API: This API is also used for the OAuth FB login.
 3.	Google Maps API: We are integrating our application with Maps to search a hiring employee nearby, if needed to meet personally to discuss the ideas.
 4.	Bitcoin Developer API: This API uses the block chain wallet method which is an easy method for websites to receive the bitcoin payments.</p>
-</p>•	Significance:
+
+**•	Significance:**
 o	Helps to develop individual profiles as they complete more work.
 o	Get to know more people working in different areas of interest.
 o	The employers and employees can find each other.
@@ -19,15 +20,14 @@ o	Awarding points for the work done and in turn the points can be encashed.
 o	We can also receive reviews and suggestions from the other peers and vice-versa.
 o	Initial registration fee and some free points awarded as a joining bonus.</p>
 
-III.	Project Plan (using Zen Hub Tool)
+**III.	Project Plan (using Zen Hub Tool)**
 1)	Schedule for four different increments 
 •	Stories (Issues): Scenario and Use case specification
- 
 •	Service Design (detailed service design, unit test design)
 •	Service Implementation (Implementation and Testing)
 2)	Project Timelines, Members, Task Responsibility
 •	Project Timelines:
-Increment 1 and 2: 
+Increment 1 and 2:
 Task1: Design a login page and sign in using Google Login.
 Task2: Design a login page and sign in using Facebook Login.
 Task3: Design a register page and sign up for the application.
