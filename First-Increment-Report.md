@@ -51,8 +51,18 @@ To create a global crowd sourcing marketplace website which allows the potential
 * Task 2: Integrating whole application and redirecting pages.
 
 **3)	Burndown Chart**
- 
-    
+These are the images for the milestones for the four increments.
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%201.PNG">
+
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%202.PNG">
+
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%203.PNG">
+
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%204.PNG">
+
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%205.PNG">
+
+     
 IV.	First Increment Report
 **•	Existing Services/ REST API**
 <p>As of now, we are not using any REST API, we are still in the research process of connecting to external DB and we will be mostly using SQL DB to fetch the data from the external resource.</p>
