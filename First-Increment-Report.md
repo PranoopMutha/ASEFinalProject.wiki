@@ -56,7 +56,8 @@ To create a global crowd sourcing marketplace website which allows the potential
 IV.	First Increment Report
 **•	Existing Services/ REST API**
 <p>As of now, we are not using any REST API, we are still in the research process of connecting to external DB and we will be mostly using SQL DB to fetch the data from the external resource.</p>
-**•	Detail Design of Features**
+
+**<p>•	Detail Design of Features**</p>
 <p>The key features of the project are divided into tasks for each of the team member for each increment.</p>
 
 <p>Starting with the first couple of increments, we will be working on Login, Register and User Profile Pages and redirecting the login page to the home page using OAuth Logins. The User profile pages will be including all the background information of the user such as the educational background, personal details, work experience etc. In the above tasks, the login page with Google will be taken care of Vinay Jaibheem, the login with Facebook will be taken care of Lakshmi, Registration Page will be taken care of Dinesh and the profile pages will be taken care of Pranoop. The profile page also includes the integration of DB with it. In addition, the whole team will be researching on both how to integrate with DB and on the PUSH Notification and setting up the environment for application.</p>
