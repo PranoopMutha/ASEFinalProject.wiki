@@ -94,7 +94,7 @@ Wire Frames:
 > ### `Screen Shot of Test Cases:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/test%20cases%20inc%202.PNG">
  
-2)	Project Timelines, Members, Task Responsibility
+## **2)	Project Timelines, Members, Task Responsibility**
 
 ### **•	Project Timelines:**
 
@@ -167,92 +167,55 @@ Wire Frames:
 **Second Increment Link:** https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/ASE%20Final%20Second%20Increment%201.0.pdf
 
 
-Deployment to Mobile:
+## **Deployment to Mobile:**
 
-1.	Hirer Sign In:
+### `1.  Hirer Sign In:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Home%20Page%20Mobile.png">
+### `2.  Hirer Sign In Validation:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Login%20Validation.png">
+### `3.  Hirer Register Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Registration%20Page%20filled%20details.png">
+### `4.  Registration Page Validations:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Reg%20Validation1.png">
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Reg%20Validation%202.png">
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Reg%20Validation3.png">
+### `5.  Employee Sign In:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Employee%20Sign%20In.png">
+### `6.  Employee Registration:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Employee%20Registration.png">
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Employee%20Registration%20Cont.png">
+### `7.  Employee Registration Success`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Employee%20Registration%20Success.png">
+### `8.  Hirer Registration Success:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Hirer%20Reg%20Success.png">
+### `9.  Main Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Category%20Page.png">
+### `10. Sub Category Home Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/SUB%20cat%20home%20page.png">
+### `11. Sub Category Selection`:
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Sub%20Category.png">
+### `12. Edit User Profile:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Edit%20User%20Profile.png">
+### `13. User Profile Update Success:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Profile%20Success%20Alert.png">
+### `14. Forgot Password:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Forgot%20Password%20Filled.png">
+### `15. Display Employee List Based on Cateory and Sub Category:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Fetching%20Employee%20List.png">
+### `16. Change Password:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Change%20Password%20Filled.png">
 
- 
+## **Project Management**
+  * Implementation Status Report
+     * Work Completed
+           <p>Created Login Page, Registration Pages for both Employee and Hirer, Home Page, Sub Technology Page with some records from xml as temporary until data base configuration gets completed along with Architecture Diagram, wire frames and UML Diagrams</p>
+     * Work to be Completed 
+          <p>Integrating Firebase DB with android i.e. collect data related to employee and hirer. and integrating Push Notificaiton API for sending the mail when the user clicks on Forgot Password.</p>
 
-
-
-
-
-
-
-2.	Hirer Sign In Validation:
- 
-3.	Hirer Register Page:
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-4.	Registration Page Validations
- 
- 
- 
-
-Employee Sign In:
- 
-
-
-Employee Registration:
- 
-
- 
-
-
-
-Employee Registration Success
- 
-
-
-Hirer Registration Success:
- 
-
-Main Page:
- 
-
-Sub Category Home Page:
- 
-
-Sub Category Selection:
- 
-
-Edit User Profile:
- 
-User Profile Update Success:
- 
-
-Forgot Password:
- 
-Display Employee List Based on Category and Sub Category:
- 
-
-
-Change Password:
- 
-
-•	Project Management
-o	Implementation Status Report
-o	Work Completed
-Created Login Page, Registration Pages for both Employee and Hirer, Home Page, Sub Technology Page with some records from xml as temporary until data base configuration gets completed along with Architecture Diagram, wire frames and UML Diagrams
-o	Work to be Completed 
-Integrating Firebase DB with android i.e. collect data related to employee and hirer.
-
-•	Bibliography
-www.freelancer.com
-www.developers.google.com
-www.developers.facebook.com
-www.blockchain.info/api
-www.creately.com
-www.developers.firebase.com
+## **Bibliography**
+* www.freelancer.com
+* www.developers.google.com
+* www.developers.facebook.com
+* www.blockchain.info/api
+* www.creately.com
+* www.developers.firebase.com
