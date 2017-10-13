@@ -141,29 +141,31 @@ Wire Frames:
 ## `IV.	Second Increment Report`
 
 **Existing Services/ REST API**
-As of now, we are not using any REST API, we are still in the research process of connecting to external DB and we will be mostly using SQL DB to fetch the data from the external resource.
+<p>As of now, we are not using any REST API, we are still in the research process of connecting to external DB and we will be mostly using SQL DB to fetch the data from the external resource.</p>
 
-*** Detail Design of Features**
-The key features of the project are divided into tasks for each of the team member for each increment.
+**Detail Design of Features**
+<p>The key features of the project are divided into tasks for each of the team member for each increment.</p>
 
-Starting with the first couple of increments, we will be working on Login, Register and User Profile Pages and redirecting the login page to the home page using login. The User profile pages will be including all the background information of the user such as the educational background, personal details, work experience etc. In the above tasks, the login page was taken care by Vinay Jaibheem, the login with Facebook will be taken care of Lakshmi, Registration Page will be taken care of Dinesh and the profile pages will be taken care of Pranoop. The profile page also includes the integration of DB with it. In addition, the whole team will be researching on both how to integrate with DB and on the PUSH Notification and setting up the environment for application.
+<p>Starting with the first couple of increments, we will be working on Login, Register and User Profile Pages and redirecting the login page to the home page using login. The User profile pages will be including all the background information of the user such as the educational background, personal details, work experience etc. In the above tasks, the login page was taken care by Vinay Jaibheem, the login with Facebook will be taken care of Lakshmi, Registration Page will be taken care of Dinesh and the profile pages will be taken care of Pranoop. The profile page also includes the integration of DB with it. In addition, the whole team will be researching on both how to integrate with DB and on the PUSH Notification and setting up the environment for application.</p>
 
-Moving to the third increment, retrieving jobs related to the user profile will be done by Pranoop. Once the user updates his skills in the profile, the jobs matching to it will be displayed. In detail, the skills will be taken as a filter for retrieving jobs that are best suited for the user. Next, Integrating Google Maps API will be taken care of Vinay Jaibheem, which helps the employer to meet the employee sometimes if in case there is a need to meet in person or he wants someone to work within their office premises. Developing users profile will be taken care of Lakshmi, which will be including features like notifications or projects list done by the user etc. and finally, connecting with external DB will be taken care of Dinesh. The whole team will be working on the research of the Bitcoin API. This is the API which is used for payment transfer in our application, which is a type of crypto currency.
+<p>Moving to the third increment, retrieving jobs related to the user profile will be done by Pranoop. Once the user updates his skills in the profile, the jobs matching to it will be displayed. In detail, the skills will be taken as a filter for retrieving jobs that are best suited for the user. Next, Integrating Google Maps API will be taken care of Vinay Jaibheem, which helps the employer to meet the employee sometimes if in case there is a need to meet in person or he wants someone to work within their office premises. Developing users profile will be taken care of Lakshmi, which will be including features like notifications or projects list done by the user etc. and finally, connecting with external DB will be taken care of Dinesh. The whole team will be working on the research of the Bitcoin API. This is the API which is used for payment transfer in our application, which is a type of crypto currency.</p>
 
-Finally moving to the fourth increment, Pranoop and Vinay will be working on the Bitcoin API for payments mainly and the whole team will be working on the integrating and documentation, and the presentation part of the application.
+<p>Finally moving to the fourth increment, Pranoop and Vinay will be working on the Bitcoin API for payments mainly and the whole team will be working on the integrating and documentation, and the presentation part of the application.</p>
 
-Below attached is the sample sequence diagram for the application 
+* **Testing**
+<p>At each phase of the application, the testing goes on and the whole team will be part of this throughout the process of the application.</p>
 
-
-•	Testing
-At each phase of the application, the testing goes on and the whole team will be part of this throughout the process of the application.
-
-•	Implementation
-As of now, we are trying to implement the project in both web as well as mobile app, but according to the time and constraints of the team members, we may limit to web application only. We will be using HTML5, CSS3, Angular JS, JSON, SQL DB as the primary technologies and other couple of technologies or tools, if needed.
+* **Implementation**
+<p>As of now, we are trying to implement the project in both web as well as mobile app, but according to the time and constraints of the team members, we may limit to web application only. We will be using HTML5, CSS3, Angular JS, JSON, SQL DB as the primary technologies and other couple of technologies or tools, if needed.</p>
 
 
-•	Deployment
-The whole project will be deployed to the GitHub for each increment for sure and whenever we are completed with the tasks within the increment. PFB the GitHub link and WIKI for our final project:
+* **Deployment**
+<p>The whole project will be deployed to the GitHub for each increment for sure and whenever we are completed with the tasks within the increment. PFB the GitHub link and WIKI for our final project:
+
+**GitHub Link:** https://github.com/PranoopMutha/ASEFinalProject
+
+**Second Increment Link:** https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/ASE%20Final%20Second%20Increment%201.0.pdf
+
 
 Deployment to Mobile:
 
@@ -239,11 +241,6 @@ Display Employee List Based on Category and Sub Category:
 
 Change Password:
  
-
-
-•	GitHub and Wiki Links
-GitHub Link: https://github.com/PranoopMutha/ASEFinalProject
-Wiki Link: https://github.com/PranoopMutha/ASEFinalProject/wiki
 
 •	Project Management
 o	Implementation Status Report
