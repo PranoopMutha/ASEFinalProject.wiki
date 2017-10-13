@@ -96,32 +96,32 @@ Wire Frames:
  
 2)	Project Timelines, Members, Task Responsibility
 
-•	Project Timelines:
+### **•	Project Timelines:**
 
-Increment 1: 
-Task1: Design a login page and sign in using Google Login.
-Task2: Design a login page and sign in using Facebook Login.
-Task3: Design a register page and sign up for the application.
-Task4 (Common Task): Research on Push Notification and setting up the environment for the application.
+**Increment 1: **
+* Task1: Design a login page and sign in using Google Login.
+* Task2: Design a login page and sign in using Facebook Login.
+* Task3: Design a register page and sign up for the application.
+* Task4 (Common Task): Research on Push Notification and setting up the environment for the application.
 
-Increment 2:
-Task1: Create Hirer Registration Page and Change Password Page. (Vinay Jaibheem)
-Task2: Create Profile Page for Employee and Update Profile. (Pranoop Mutha)
-Task3: Create Category and Sub Category pages. (Lakshmi Mrudula)
-Task4: Create Forgot Password and research on Push Notification for sending SMS to mail. (Dinesh)
-Task5 (Common Task): Research on integrating Firebase with Android Studio to retrieve and save the employee and hirer records. 
+**Increment 2:**
+* Task1: Create Hirer Registration Page and Change Password Page. (Vinay Jaibheem)
+* Task2: Create Profile Page for Employee and Update Profile. (Pranoop Mutha)
+* Task3: Create Category and Sub Category pages. (Lakshmi Mrudula)
+* Task4: Create Forgot Password and research on Push Notification for sending SMS to mail. (Dinesh)
+* Task5 (Common Task): Research on integrating Firebase with Android Studio to retrieve and save the employee and hirer records. 
 
-Increment 3:
-Task1: Retrieving jobs related to the user profile. 
-Task2: Integrating Google Maps API for searching users nearby.
-Task3: Developing Users Profile.
-Task4: Connecting with the External DB
-Task5 (Common Task): Research on Bitcoin API.
+**Increment 3:**
+* Task1: Retrieving jobs related to the user profile. 
+* Task2: Integrating Google Maps API for searching users nearby.
+* Task3: Developing Users Profile.
+* Task4: Connecting with the External DB
+* Task5 (Common Task): Research on Bitcoin API.
 
 
-Increment4:
-Task1: Integrating Bitcoin API
-Task2: Integrating whole application and redirecting pages.
+**Increment4:**
+* Task1: Integrating Bitcoin API
+* Task2: Integrating whole application and redirecting pages.
 
 3)	Burndown Charts
 
