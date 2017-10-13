@@ -4,9 +4,9 @@
 ### **II.	Project Goal and Objectives** 
 
 **<p>•	Overall Goal:** To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.</p>
-**<p>•	Specific Objectives:** Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. </p>
+**<p>•	Specific Objectives:** Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have.</p>
 
-**•<p>	Specific Features:**
+**<p>* 	Specific Features:**
 
 1.	User Registration
 2.	User Login
@@ -83,13 +83,13 @@ Wire Frames:
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Sequence%20Diagram.jpg">
  
 
-•	Use Cases:
+### **Use Cases:**
 1.	Employee Profile Registration: This will check whether the employee has given the complete details for account registration.
 2.	Employee Experience and Skills Registration: This will check whether the Employee is able to give the full details for registering the account.
 3.	Home Page: This will check whether the hirer is able to search for the required employee or not.
 4.	Technology Selection Page: This will check whether the employee is available for a role is well – known with the technology or not.
 
-•	Service Implementation (Implementation and Testing)
+### **Service Implementation (Implementation and Testing)**
 
 > ### `Screen Shot of Test Cases:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/test%20cases%20inc%202.PNG">
@@ -171,37 +171,55 @@ Wire Frames:
 
 ### `1.  Hirer Sign In:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Home%20Page%20Mobile.png">
+
 ### `2.  Hirer Sign In Validation:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Login%20Validation.png">
+
 ### `3.  Hirer Register Page:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Registration%20Page%20filled%20details.png">
+
 ### `4.  Registration Page Validations:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Reg%20Validation1.png">
+
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Reg%20Validation%202.png">
+
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Reg%20Validation3.png">
+
 ### `5.  Employee Sign In:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Employee%20Sign%20In.png">
+
 ### `6.  Employee Registration:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Employee%20Registration.png">
+
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Employee%20Registration%20Cont.png">
+
 ### `7.  Employee Registration Success`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Employee%20Registration%20Success.png">
+
 ### `8.  Hirer Registration Success:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Hirer%20Reg%20Success.png">
+
 ### `9.  Main Page:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Category%20Page.png">
+
 ### `10. Sub Category Home Page:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/SUB%20cat%20home%20page.png">
+
 ### `11. Sub Category Selection`:
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Sub%20Category.png">
+
 ### `12. Edit User Profile:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Edit%20User%20Profile.png">
+
 ### `13. User Profile Update Success:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Profile%20Success%20Alert.png">
+
 ### `14. Forgot Password:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Forgot%20Password%20Filled.png">
+
 ### `15. Display Employee List Based on Cateory and Sub Category:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Fetching%20Employee%20List.png">
+
 ### `16. Change Password:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Mobile%20Screen%20Shots/Change%20Password%20Filled.png">
 
