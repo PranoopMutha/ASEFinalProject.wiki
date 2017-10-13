@@ -42,6 +42,7 @@ a.	Push Notification API
 ### **III.	Project Plan (using Zen Hub Tool)**
 1)	Schedule for four different increments 
 •	Stories (Issues): Scenario and Use case specification
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Increment2UseCases.PNG">
  
 
 •	Service Design (detailed service design, unit test design)
