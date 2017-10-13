@@ -1,20 +1,23 @@
-I.	Introduction
-It is a system for knowledge and expertise exchange between people. No money is involved, one person provides a service to another person to get some points in the app, and those points can only be used to get services from other people. After each service, a rating is available to measure the performance and attitude of the service provider, which is one of the factors used in calculating points rate. As future developers, we wanted to develop this application which will be useful to many of the developers like us, who wanted to showcase their skills to promote themselves and be successful in their future endeavors. So, we are restricting the field of work to IT Industry.
+### **I.	Introduction**
+<p>It is a system for knowledge and expertise exchange between people. No money is involved, one person provides a service to another person to get some points in the app, and those points can only be used to get services from other people. After each service, a rating is available to measure the performance and attitude of the service provider, which is one of the factors used in calculating points rate. As future developers, we wanted to develop this application which will be useful to many of the developers like us, who wanted to showcase their skills to promote themselves and be successful in their future endeavors. So, we are restricting the field of work to Industry.</p>
  
-II.	Project Goal and Objectives 
-•	Overall Goal: To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.
-•	Specific Objectives: Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. 
-•	Specific Features:
+### **II.	Project Goal and Objectives** 
+
+**<p>•	Overall Goal:** To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.</p>
+**<p>•	Specific Objectives:** Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have. </p>
+
+**•<p>	Specific Features:**
+
 1.	User Registration
 2.	User Login
 3.	Provides option to Select Location
 4.	Google Maps API: We are integrating our application with Maps to search a hiring employee nearby, if needed to meet personally to discuss the ideas.
 5.	Select Employee
-•	Developer
-•	Manual Tester
-•	Automation Tester
-•	Team Lead
-•	Support Person
+* Developer
+* Manual Tester
+* Automation Tester
+* Team Lead
+* Support Person
 6.	Cost Estimation
 7.	Provide Feedback and rating too.
 8.	Employee Registration
@@ -22,23 +25,21 @@ II.	Project Goal and Objectives
 10.	 Sending Email for Forgot Password
 a.	Push Notification API
 11.	 User Logout
-12.	 Bitcoin Developer API: This API uses the block chain wallet     method which is an easy method for websites to receive the bitcoin payments.
-•	Significance:
-o	Helps to develop individual profiles as they complete more work.
-o	Get to know more people working in different areas of interest.
-o	The employers and employees can find each other.
-o	Post work for site members bidding on in a competitive tender process.
-o	Awarding points for the work done and in turn the points can be encashed.
-o	We can also receive reviews and suggestions from the other peers and vice-versa.
-o	Initial registration fee and some free points awarded as a joining bonus.
+12.	 Bitcoin Developer API: This API uses the block chain wallet     method which is an easy method for websites to receive the bitcoin payments.</p>
+
+**<p>	Significance:**
+
+* Helps to develop individual profiles as they complete more work.
+* Get to know more people working in different areas of interest.
+* The employers and employees can find each other.
+* Post work for site members bidding on in a competitive tender process.
+* Awarding points for the work done and in turn the points can be en-cashed.
+* We can also receive reviews and suggestions from the other peers and vice-versa.
+* Initial registration fee and some free points awarded as a joining bonus.
+</p>
 
 
-
-
-
-
-
-III.	Project Plan (using Zen Hub Tool)
+### **III.	Project Plan (using Zen Hub Tool)**
 1)	Schedule for four different increments 
 •	Stories (Issues): Scenario and Use case specification
  
