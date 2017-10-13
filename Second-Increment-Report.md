@@ -97,7 +97,7 @@ Wire Frames:
 2)	Project Timelines, Members, Task Responsibility
 
 ### **•	Project Timelines:**
-
+<p>
 **Increment 1: **
 * Task1: Design a login page and sign in using Google Login.
 * Task2: Design a login page and sign in using Facebook Login.
@@ -121,7 +121,7 @@ Wire Frames:
 
 **Increment4:**
 * Task1: Integrating Bitcoin API
-* Task2: Integrating whole application and redirecting pages.
+* Task2: Integrating whole application and redirecting pages.</p>
 
 3)	Burndown Charts
 
