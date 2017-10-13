@@ -50,8 +50,8 @@ a.	Push Notification API
 > <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Class%20Diagram.jpg">
  
 Wire Frames:
-Login Page:
- 
+> ### `Login Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Login%20page%20(1).png">
 Hirer Registration Page:
  
 3. Employee Registration Page:
