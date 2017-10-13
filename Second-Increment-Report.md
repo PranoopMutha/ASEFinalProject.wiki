@@ -50,34 +50,37 @@ a.	Push Notification API
 > <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Class%20Diagram.jpg">
  
 Wire Frames:
-> ### `Login Page:`
+> ### `1. Login Page:`
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Login%20page%20(1).png">
-Hirer Registration Page:
+
+> ### `2. Hirer Registration Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Register%20page%20(1).png">
  
-3. Employee Registration Page:
+> ### `3. Employee Registration Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Employee%20register.png">
  
-4. Employee Registration (Experience):
+> ### `4. Employee Registration (Experience):`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Employee%20experience%20%20Register%20page.png">
   
-
-
-
-5. Main Page:
+> ### `5. Main Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Home%20Page.png">
  
-6. Sub Category Page:
+> ### `6. Sub Category Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Sub%20category%20%26%20Description.png">
+
+> ### `7. Employee Results List Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Employee%20Results.png">
  
-
-
-7. Employee Results List Page:
- 
-8. Employee Details Page:
- 
-
-
-
-•	Architecture Diagram
+> ### `8. Employee Details Page:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/wireframes/Employee%20details.png">
  
 
-•	Sequence Diagram
+> ### `•	Architecture Diagram`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Architecture%20Diagram.PNG">
+ 
+
+> ### `•	Sequence Diagram`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Sequence%20Diagram.jpg">
  
 
 •	Use Cases:
@@ -87,16 +90,10 @@ Hirer Registration Page:
 4.	Technology Selection Page: This will check whether the employee is available for a role is well – known with the technology or not.
 
 •	Service Implementation (Implementation and Testing)
+
+> ### `Screen Shot of Test Cases:`
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/test%20cases%20inc%202.PNG">
  
-
-
-
-
-
-
-
-
-
 2)	Project Timelines, Members, Task Responsibility
 
 •	Project Timelines:
@@ -126,17 +123,20 @@ Increment4:
 Task1: Integrating Bitcoin API
 Task2: Integrating whole application and redirecting pages.
 
+3)	Burndown Charts
 
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20inc%202.PNG">
 
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%201.PNG">
 
-3)	Burndown Chart
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%202.PNG">
+
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%203.PNG">
+
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%204.PNG">
+
+<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%205.PNG">
  
- 
- 
- 
-	
-
-
 
 IV.	Second Increment Report
 •	Existing Services/ REST API
