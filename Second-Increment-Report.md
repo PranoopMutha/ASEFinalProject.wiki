@@ -140,7 +140,7 @@ Wire Frames:
 
 ## `IV.	Second Increment Report`
 
-*** Existing Services/ REST API**
+**Existing Services/ REST API**
 As of now, we are not using any REST API, we are still in the research process of connecting to external DB and we will be mostly using SQL DB to fetch the data from the external resource.
 
 *** Detail Design of Features**
