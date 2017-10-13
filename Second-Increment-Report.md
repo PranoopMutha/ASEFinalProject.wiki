@@ -47,7 +47,7 @@ a.	Push Notification API
 
 •	Service Design (detailed service design, unit test design)
 > ## `Class Diagram`
-> ## `<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Class%20Diagram.jpg">`
+> <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Class%20Diagram.jpg">
  
 Wire Frames:
 Login Page:
