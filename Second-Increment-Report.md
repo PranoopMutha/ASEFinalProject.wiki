@@ -1,7 +1,7 @@
-### **I.	Introduction**
+### **I.	****Introduction****
 <p>It is a system for knowledge and expertise exchange between people. No money is involved, one person provides a service to another person to get some points in the app, and those points can only be used to get services from other people. After each service, a rating is available to measure the performance and attitude of the service provider, which is one of the factors used in calculating points rate. As future developers, we wanted to develop this application which will be useful to many of the developers like us, who wanted to showcase their skills to promote themselves and be successful in their future endeavors. So, we are restricting the field of work to Industry.</p>
  
-### **II.	Project Goal and Objectives** 
+### **II.	**Project Goal and Objectives** 
 
 **<p>•	Overall Goal:** To create a global crowd sourcing marketplace website which allows the potential employers to post jobs that someone can bid to compete for it and complete it more effectively and economically.</p>
 **<p>•	Specific Objectives:** Many people with valuable experience and multiple talents are either not working, or doing something that is not related to their knowledge and talent; so, it is necessary to have a system that utilizes every talent and/or knowledge that a person might have.</p>
@@ -129,8 +129,6 @@ Wire Frames:
 
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%201.PNG">
 
-<img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%202.PNG">
-
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%203.PNG">
 
 <img src="https://github.com/PranoopMutha/ASEFinalProject/blob/master/Documentation/Burndown%20chart%204.PNG">
@@ -146,7 +144,7 @@ Wire Frames:
 **Detail Design of Features**
 <p>The key features of the project are divided into tasks for each of the team member for each increment.</p>
 
-<p>Starting with the first couple of increments, we will be working on Login, Register and User Profile Pages and redirecting the login page to the home page using login. The User profile pages will be including all the background information of the user such as the educational background, personal details, work experience etc. In the above tasks, the login page was taken care by Vinay Jaibheem, the login with Facebook will be taken care of Lakshmi, Registration Page will be taken care of Dinesh and the profile pages will be taken care of Pranoop. The profile page also includes the integration of DB with it. In addition, the whole team will be researching on both how to integrate with DB and on the PUSH Notification and setting up the environment for application.</p>
+<p>Starting with the first couple of increments, we will be working on Login, Register and User Profile Pages and redirecting the login page to the home page using login. The User profile pages will be including all the background information of the user such as the educational background, personal details, work experience etc. In the above tasks, the login page was taken care by Vinay Jaibheem, the Registration page will be taken care of Lakshmi, Home Page will be taken care of Dinesh and the profile pages will be taken care of Pranoop. The profile page also includes the integration of DB with it. In addition, the whole team will be researching on both how to integrate with DB and on the PUSH Notification and setting up the environment for application.</p>
 
 <p>Moving to the third increment, retrieving jobs related to the user profile will be done by Pranoop. Once the user updates his skills in the profile, the jobs matching to it will be displayed. In detail, the skills will be taken as a filter for retrieving jobs that are best suited for the user. Next, Integrating Google Maps API will be taken care of Vinay Jaibheem, which helps the employer to meet the employee sometimes if in case there is a need to meet in person or he wants someone to work within their office premises. Developing users profile will be taken care of Lakshmi, which will be including features like notifications or projects list done by the user etc. and finally, connecting with external DB will be taken care of Dinesh. The whole team will be working on the research of the Bitcoin API. This is the API which is used for payment transfer in our application, which is a type of crypto currency.</p>
 
