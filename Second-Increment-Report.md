@@ -105,11 +105,12 @@ Wire Frames:
 * Task4 (Common Task): Research on Push Notification and setting up the environment for the application.
 
 **Increment 2:**
-* Task1: Create Hirer Registration Page and Change Password Page. (Vinay Jaibheem)
-* Task2: Create Profile Page for Employee and Update Profile. (Pranoop Mutha)
-* Task3: Create Category and Sub Category pages. (Lakshmi Mrudula)
-* Task4: Create Forgot Password and research on Push Notification for sending SMS to mail. (Dinesh)
+* Task1: Create Employee Registration Page, Hirer Login Page and Employee Change Password Logic. (Vinay Jaibheem)
+* Task2: Create Profile Page for Employee and Update Profile, Hirer Change Password Logic. (Pranoop Mutha)
+* Task3: Create Hirer Registration Page, Hire Registration Success Logic, Hirer Home Page, Category and Sub Category pages. (Lakshmi Mrudula)
+* Task4: Create Technician Forgot Password, Technician Details, Technicians List Page and research on Push Notification for sending SMS to mail when clicked on Forgot Password- (Dinesh)
 * Task5 (Common Task): Research on integrating Firebase with Android Studio to retrieve and save the employee and hirer records. 
+ 
 
 **Increment 3:**
 * Task1: Retrieving jobs related to the user profile. 
