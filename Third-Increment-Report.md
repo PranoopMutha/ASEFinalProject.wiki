@@ -13,19 +13,17 @@
 3.	Provides option to Select Location
 4.	Google Maps API: We are integrating our application with Maps to search a hiring employee nearby, if needed to meet personally to discuss the ideas.
 5.	Select Employee
-* Developer
-* Manual Tester
-* Automation Tester
-* Team Lead
-* Support Person
+* Front End Developer
+* Back End Developer
+* Full Stack Developer
+* Test Engineer
 6.	Cost Estimation
 7.	Provide Feedback and rating too.
 8.	Employee Registration
 9.	Updating Profile
 10.	 Sending Email for Forgot Password
 a.	Push Notification API
-11.	 User Logout
-12.	 Bitcoin Developer API: This API uses the block chain wallet     method which is an easy method for websites to receive the bitcoin payments.</p>
+11.	 User Logout</p>
 
 **<p>	Significance:**
 
